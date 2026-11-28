@@ -28,7 +28,9 @@ DETAILS
 2. Game content
    All photos, sounds, voices and pictures are bundled inside the app
    itself. Nothing is downloaded, and no request ever leaves your
-   device while your child plays.
+   device while your child plays. Inside the parent-gated credits
+   screen, there is one optional link to the full photo credits list
+   that opens in your device's browser if a parent taps it.
 
 3. Settings and sticker book
    Two things are saved, on your device only:
